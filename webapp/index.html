@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEURAL_CORE_OS | Diagnostic Command Center</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#e9feff",
+            "primary-fixed": "#63f7ff",
+            "primary-fixed-dim": "#00dce5",
+            "primary-container": "#00f5ff",
+            "secondary": "#ebb2ff",
+            "secondary-container": "#b600f8",
+            "tertiary": "#fff9f5",
+            "surface": "#111417",
+            "surface-variant": "#323539",
+            "background": "#111417",
+            "on-surface": "#e1e2e7",
+            "on-surface-variant": "#b9caca",
+            "outline-variant": "#3a494a",
+            "error": "#ffb4ab",
+          },
+          fontFamily: {
+            sans: ["Space Grotesk", "sans-serif"],
+          }
+        },
+      },
+    }
+  </script>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
